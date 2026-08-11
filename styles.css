@@ -1282,14 +1282,14 @@ strong {
   }
 
   .hero h2 {
-    display: flex;
-    flex-direction: column;
-
-    gap: 4px;
+  display: block;
+  line-height: 1.35;
   }
 
   .separator {
-    display: none;
+    display: inline;
+    padding: 0 8px;
+    color: var(--accent);
   }
 
   .hero-actions {
